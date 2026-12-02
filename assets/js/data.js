@@ -175,7 +175,7 @@ window.BPR = {
         es: "Convierte una portada y una canción en un vídeo promocional que reacciona al audio: fondo desenfocado, portada nítida y visualizador renderizado. Interfaz gráfica y línea de comandos.",
       },
       platforms: ["Windows", "macOS", "Linux"],
-      version: "v0.2.0",
+      version: "v0.3.0",
       icon: "spinclip.svg",
       url: "https://spinclip.bandpassrecords.com/",
       links: [
